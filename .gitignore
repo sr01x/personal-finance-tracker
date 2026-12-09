@@ -1,0 +1,20 @@
+# Virtual environment folder (ye local machine ke packages rakhta hai, git me nahi bhejte)
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest cache
+.pytest_cache/
+
+# Generated chart images (outputs folder me runtime par bante hain)
+outputs/*.png
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

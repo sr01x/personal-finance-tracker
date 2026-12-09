@@ -1,0 +1,68 @@
+date,description,amount,category,type
+2026-09-01,Monthly Salary TCS,55000,Salary,income
+2026-09-02,Flat Rent September Koramangala,14000,Rent,expense
+2026-09-03,Swiggy Dinner Biryani,420,Food,expense
+2026-09-04,Uber Auto to Office,180,Transport,expense
+2026-09-05,BESCOM Electricity Bill,1450,Bills,expense
+2026-09-06,Jio Fiber Broadband Recharge,999,Bills,expense
+2026-09-07,BigBasket Weekly Groceries,1350,Food,expense
+2026-09-08,Netflix Monthly Subscription,649,Entertainment,expense
+2026-09-10,Amazon Wireless Mouse,899,Shopping,expense
+2026-09-11,Zomato Lunch Masala Dosa,260,Food,expense
+2026-09-12,Ola Cab Airport Drop,720,Transport,expense
+2026-09-14,Apollo Pharmacy Vitamins,540,Health,expense
+2026-09-15,UPI Transfer to Mom,3000,UPI Transfer,expense
+2026-09-16,Airtel Prepaid Recharge,599,Bills,expense
+2026-09-18,Flipkart Cotton T-Shirts,1299,Shopping,expense
+2026-09-19,Chai Point Evening Snacks,190,Food,expense
+2026-09-20,PVR Cinemas Movie Ticket,480,Entertainment,expense
+2026-09-22,Namma Metro Card Topup,400,Transport,expense
+2026-09-24,Swiggy Instamart Milk and Bread,310,Food,expense
+2026-09-25,Freelance Python Tutoring,4500,Freelance,income
+2026-09-27,UPI Transfer Split Dinner Rahul,650,UPI Transfer,expense
+2026-09-29,Zomato Pizza Weekend,680,Food,expense
+2026-10-01,Monthly Salary TCS,55000,Salary,income
+2026-10-02,Flat Rent October Koramangala,14000,Rent,expense
+2026-10-03,BESCOM Electricity Bill,1620,Bills,expense
+2026-10-04,Swiggy Breakfast Idli Vada,220,Food,expense
+2026-10-05,Uber Cab to Railway Station,340,Transport,expense
+2026-10-06,Jio Fiber Broadband Recharge,999,Bills,expense
+2026-10-07,Blinkit Groceries and Fruits,1480,Food,expense
+2026-10-08,Netflix Monthly Subscription,649,Entertainment,expense
+2026-10-10,Amazon Diwali Lights and Decor,1850,Shopping,expense
+2026-10-12,Flipkart Running Shoes,2799,Shopping,expense
+2026-10-13,Zomato North Indian Thali,390,Food,expense
+2026-10-14,Ola Auto Market Trip,145,Transport,expense
+2026-10-16,UPI Transfer Diwali Gift Sister,2500,UPI Transfer,expense
+2026-10-18,Myntra Kurta Festive Sale,1699,Shopping,expense
+2026-10-19,Spotify Premium Plan,119,Entertainment,expense
+2026-10-20,Swiggy Late Night Roll,340,Food,expense
+2026-10-22,1mg Medicine Order,780,Health,expense
+2026-10-24,Indane LPG Gas Cylinder,910,Bills,expense
+2026-10-25,Amazon Cashback Refund,350,Refund,income
+2026-10-26,Namma Metro Smart Card,500,Transport,expense
+2026-10-28,Dominos Pizza Party,1150,Food,expense
+2026-10-30,Zomato Biryani Lunch,320,Food,expense
+2026-10-31,UPI Transfer Roommate WiFi Share,500,UPI Transfer,income
+2026-11-01,Monthly Salary TCS,55000,Salary,income
+2026-11-02,Flat Rent November Koramangala,14000,Rent,expense
+2026-11-03,BESCOM Electricity Bill,1310,Bills,expense
+2026-11-04,Swiggy Lunch Veg Thali,290,Food,expense
+2026-11-05,Ola Cab Rainy Evening,410,Transport,expense
+2026-11-06,Jio Fiber Broadband Recharge,999,Bills,expense
+2026-11-07,DMart Monthly Groceries,2450,Food,expense
+2026-11-08,Netflix Monthly Subscription,649,Entertainment,expense
+2026-11-10,Zomato Chai and Samosa,175,Food,expense
+2026-11-12,Uber Bike Commute,95,Transport,expense
+2026-11-13,Amazon Laptop Stand,1150,Shopping,expense
+2026-11-15,UPI Transfer to Mom,3000,UPI Transfer,expense
+2026-11-16,Airtel Postpaid Mobile Bill,699,Bills,expense
+2026-11-17,BookMyShow Comedy Show,799,Entertainment,expense
+2026-11-19,Swiggy Dinner Paneer Bowl,360,Food,expense
+2026-11-21,CultFit Health Checkup,1499,Health,expense
+2026-11-22,Flipkart Backpack,1499,Shopping,expense
+2026-11-24,Namma Metro Topup,400,Transport,expense
+2026-11-25,Freelance Web Bug Fix,6000,Freelance,income
+2026-11-27,BigBasket Fresh Vegetables,890,Food,expense
+2026-11-28,UPI Transfer Cab Split Amit,280,UPI Transfer,income
+2026-11-29,Zomato South Indian Dinner,310,Food,expense
