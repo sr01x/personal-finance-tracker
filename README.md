@@ -18,6 +18,9 @@ personal-finance-tracker/
 ├── data/
 │   ├── sample_transactions.csv   # 67 sample Indian transactions across 3 months
 │   └── budgets.json              # Monthly category budget limits (INR)
+├── docs/
+│   ├── category_spending.png     # Sample category spending chart for README
+│   └── monthly_trend.png         # Sample monthly income vs expense chart
 ├── outputs/                      # Saved text reports and PNG charts
 ├── src/
 │   ├── __init__.py
@@ -123,16 +126,15 @@ Open **PowerShell** inside the project folder (`personal-finance-tracker`) and r
 * WARNING [80%+]: 'Entertainment' spent Rs. 1448.00 / Rs. 1500.00 (96.5%)
 ```
 
-## Chart Screenshots (Placeholder)
+## Chart Screenshots
 
-Exporting a report (menu option `7`) saves PNG charts into the `outputs/` folder. After running an export, your screenshots will appear at:
+Running `python main.py --file data/sample_transactions.csv --month 2026-11` or exporting a report (menu option `7`) saves PNG charts into `outputs/`. Sample charts generated from the demo data are shown below:
 
-- **Category Spending Bar Chart:** `outputs/category_spending_2026-11.png` *(or `outputs/category_spending.png`)*
-  <!-- ![Category Spending Bar Chart](outputs/category_spending_2026-11.png) -->
-- **Monthly Income vs. Expense Trend:** `outputs/monthly_trend.png`
-  <!-- ![Monthly Trend Line Chart](outputs/monthly_trend.png) -->
+### Category Spending Bar Chart (2026-11)
+![Category Spending Bar Chart](docs/category_spending.png)
 
-*(Uncomment the Markdown image lines above once you generate charts in `outputs/` and want to embed them here.)*
+### Monthly Income vs. Expense Trend
+![Monthly Income vs. Expense Trend](docs/monthly_trend.png)
 
 ## Limitations
 

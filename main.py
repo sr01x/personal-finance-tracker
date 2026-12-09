@@ -478,7 +478,7 @@ def handle_export_report(
 
     os.makedirs(output_dir, exist_ok=True)
     report_path = os.path.join(output_dir, f"report_{label}.txt")
-    bar_path = os.path.join(output_dir, f"category_spending_{label}.png")
+    bar_path = os.path.join(output_dir, "category_spending.png")
     trend_path = os.path.join(output_dir, "monthly_trend.png")
 
     report_text = build_report_text(transactions, budgets, month=chosen_month)
@@ -525,14 +525,28 @@ def run_cli(
     transactions = load_transactions(file_path)
     budgets = load_budgets(budgets_path)
 
-    # If --month was supplied on the command line, show that report directly and exit.
+    # If --month was supplied on the command line, show that report, save charts, and exit.
     if report_month is not None:
         if not is_valid_month(report_month):
             print(
                 f"Invalid --month '{report_month}'. Please use YYYY-MM format (example: 2026-11)."
             )
             return
-        print(build_report_text(transactions, budgets, month=report_month.strip()))
+        clean_month = report_month.strip()
+        print(build_report_text(transactions, budgets, month=clean_month))
+        saved_bar = plot_category_spending(
+            transactions,
+            output_path=os.path.join(output_dir, "category_spending.png"),
+            month=clean_month,
+        )
+        saved_trend = plot_monthly_trend(
+            transactions,
+            output_path=os.path.join(output_dir, "monthly_trend.png"),
+        )
+        if saved_bar:
+            print(f"\nSaved category bar chart: {saved_bar}")
+        if saved_trend:
+            print(f"Saved monthly trend chart: {saved_trend}")
         return
 
     print(f"Loaded {len(transactions)} transaction(s) from '{file_path}'.")
